@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.vaxslot.auth.AuthServiceTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 13.69 s -- in com.vaxslot.auth.AuthServiceTest

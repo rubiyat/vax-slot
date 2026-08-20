@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: vaxslot
+  profiles:
+    active: dev
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false
+
+app:
+  jwt:
+    secret: 9a6e2c8f1b4d7e0a3f5c6b8d9e2f4a1b8c7d6e5f4a3b2c1d0e9f8a7b6c5d4e3f
+    access-token-expiration-ms: 900000       # 15 minutes
+    refresh-token-expiration-ms: 604800000    # 7 days
+  security:
+    cors:
+      allowed-origins: "*"
+      allowed-methods: GET,POST,PUT,PATCH,DELETE,OPTIONS
+      allowed-headers: "*"
+  appointment:
+    cancellation-window-hours: 2
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operationsSorter: method
